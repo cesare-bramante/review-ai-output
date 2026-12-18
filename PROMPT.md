@@ -100,6 +100,7 @@ Owner: <person or team>
 - Each finding with its recommended decision and whether it blocks the next step.
 - Then the decision record, or one-line notes when only small fixes were found.
 - End with what only a person can check, as a short list, and leave the final decision to them.
+- If the request also asks to fix or apply changes, review first, show the findings and ask which ones to apply. Change nothing before the person answers.
 
 ## 6 · How to start
 
