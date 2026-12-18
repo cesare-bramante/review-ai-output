@@ -31,7 +31,7 @@ The method comes from Anna's article [How to review AI prototypes before they re
 
 ## Version
 
-v3 (December 2026), with the changes from Anna's tests on two real projects.
+v4 (December 2026): the skill now starts when someone asks whether something is ready to ship, release, test or hand off, and it asks before applying fixes. v3 added the changes from Anna's tests on two real projects.
 
 ## License
 
