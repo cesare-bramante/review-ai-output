@@ -1,6 +1,6 @@
 ---
 name: review-ai-output
-description: "Review an AI-built prototype, feature, copy or plan before it reaches users: get the brief, set the risk, check four layers, recommend a decision per finding and flag what blocks the next step. A person makes the final call."
+description: "Review work before it reaches users (a prototype, screen, feature, flow, copy or plan), especially when an AI produced it. Use it when someone asks whether something is ready to ship, release, test or hand off, even without the word \"review\". Not for direct edits such as fixing a typo. Get the brief, set the risk, check four layers, recommend a decision per finding and flag what blocks the next step. A person makes the final call."
 ---
 
 # Review AI output before it reaches users
@@ -101,6 +101,7 @@ Owner: <person or team>
 - Each finding with its recommended decision and whether it blocks the next step.
 - Then the decision record, or one-line notes when only small fixes were found.
 - End with what only a person can check, as a short list, and leave the final decision to them.
+- If the request also asks to fix or apply changes, review first, show the findings and ask which ones to apply. Change nothing before the person answers.
 
 ## 6 · How to start
 
